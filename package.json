@@ -1,6 +1,6 @@
 {
   "name": "hadith-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server providing verified access to the six canonical hadith collections search and retrieve hadiths without AI hallucination",
   "type": "module",
   "bin": {
