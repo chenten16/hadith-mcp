@@ -3,16 +3,45 @@
   "version": "0.1.0",
   "description": "MCP server providing verified access to the six canonical hadith collections search and retrieve hadiths without AI hallucination",
   "type": "module",
-  "bin": { "hadith-mcp": "./dist/index.js" },
-  "files": ["dist/", "data/hadith.db", "README.md", "LICENSE"],
+  "bin": {
+    "hadith-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist/",
+    "data/hadith.db",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc",
     "ingest": "tsx scripts/ingest.ts"
   },
-  "keywords": ["mcp", "model-context-protocol", "hadith", "islamic", "claude", "ai", "sunnah", "bukhari", "muslim"],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hadith",
+    "islamic",
+    "claude",
+    "ai",
+    "sunnah",
+    "bukhari",
+    "muslim"
+  ],
   "author": "Med Filali",
   "license": "MIT",
   "repository": "github:chenten16/hadith-mcp",
   "homepage": "https://github.com/chenten16/hadith-mcp",
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "better-sqlite3": "^12.10.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
 }
