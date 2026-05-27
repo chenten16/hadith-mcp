@@ -37,6 +37,22 @@ Restart Claude Desktop.
 - `get_hadith(book, number)` — fetch by reference
 - `verify_hadith(text)` — anti-hallucination check
 
+## Quick Install (Claude Desktop)
+
+Edit `~/Library/Application Support/Claude/claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "hadith": {
+      "command": "npx",
+      "args": ["-y", "hadith-mcp"]
+    }
+  }
+}
+```
+Restart Claude Desktop
+
 ## Example usage
 
 Ask Claude: *"Find me a hadith about intentions"* or *"Is this hadith real: الطهور شطر الإيمان?"*
