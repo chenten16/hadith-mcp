@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Source data (cloned repo, can be re-fetched)
+data/hadith-json/
+
+# Generated database (will be committed via npm "files" but not via git)
+data/hadith.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Env
+.env
+.env.local
